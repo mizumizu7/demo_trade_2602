@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+
+# 仮想環境
+venv/
+
+# ビルド
+build/
+dist/
+*.egg-info/
+
+# 環境変数
+.env
+
+# SQLite
+*.db
+
+.DS_Store
